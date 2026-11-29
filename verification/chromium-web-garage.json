@@ -1,0 +1,393 @@
+{
+  "files": {
+    "index.html": "c094415802c766bd00aba38ce9fa541f31cb78067bad1f512793dd1aefd0c2a9",
+    "game.js": "6e06a0a8af36bc5df59d5c3876a41122ecbad8bbb2923d4ebeb193bc8b3c2400"
+  },
+  "chromium": {
+    "version": "158.0.8127.0",
+    "preStart": {
+      "from": {
+        "callbacks": 5,
+        "draws": 202
+      },
+      "to": {
+        "callbacks": 5,
+        "draws": 202
+      }
+    },
+    "keyboardStart": true,
+    "paused": {
+      "from": {
+        "callbacks": 35,
+        "draws": 741
+      },
+      "to": {
+        "callbacks": 35,
+        "draws": 741
+      }
+    },
+    "keyboardResume": true,
+    "layouts": [
+      {
+        "width": 320,
+        "height": 568,
+        "scrollWidth": 320,
+        "elements": {
+          "tap": {
+            "left": 100.109375,
+            "top": 424,
+            "right": 219.875,
+            "bottom": 496,
+            "width": 119.765625,
+            "height": 72
+          },
+          "down": {
+            "left": 8,
+            "top": 424,
+            "right": 92.109375,
+            "bottom": 496,
+            "width": 84.109375,
+            "height": 72
+          },
+          "up": {
+            "left": 227.875,
+            "top": 424,
+            "right": 312,
+            "bottom": 496,
+            "width": 84.125,
+            "height": 72
+          },
+          "feedback": {
+            "left": 8,
+            "top": 400.125,
+            "right": 112.28125,
+            "bottom": 418.875,
+            "width": 104.28125,
+            "height": 18.75
+          },
+          "scene": {
+            "left": 0,
+            "top": 92,
+            "right": 320,
+            "bottom": 360,
+            "width": 320,
+            "height": 268
+          }
+        },
+        "mode": "3d"
+      },
+      {
+        "width": 360,
+        "height": 640,
+        "scrollWidth": 360,
+        "elements": {
+          "tap": {
+            "left": 112.234375,
+            "top": 496,
+            "right": 247.75,
+            "bottom": 568,
+            "width": 135.515625,
+            "height": 72
+          },
+          "down": {
+            "left": 12,
+            "top": 496,
+            "right": 104.234375,
+            "bottom": 568,
+            "width": 92.234375,
+            "height": 72
+          },
+          "up": {
+            "left": 255.75,
+            "top": 496,
+            "right": 347.984375,
+            "bottom": 568,
+            "width": 92.234375,
+            "height": 72
+          },
+          "feedback": {
+            "left": 12,
+            "top": 472.125,
+            "right": 143.890625,
+            "bottom": 490.875,
+            "width": 131.890625,
+            "height": 18.75
+          },
+          "scene": {
+            "left": 0,
+            "top": 92,
+            "right": 359.984375,
+            "bottom": 432,
+            "width": 359.984375,
+            "height": 340
+          }
+        },
+        "mode": "3d"
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "elements": {
+          "tap": {
+            "left": 121.328125,
+            "top": 694,
+            "right": 268.65625,
+            "bottom": 766,
+            "width": 147.328125,
+            "height": 72
+          },
+          "down": {
+            "left": 12,
+            "top": 694,
+            "right": 113.328125,
+            "bottom": 766,
+            "width": 101.328125,
+            "height": 72
+          },
+          "up": {
+            "left": 276.65625,
+            "top": 694,
+            "right": 377.984375,
+            "bottom": 766,
+            "width": 101.328125,
+            "height": 72
+          },
+          "feedback": {
+            "left": 12,
+            "top": 666.625,
+            "right": 143.890625,
+            "bottom": 685.375,
+            "width": 131.890625,
+            "height": 18.75
+          },
+          "scene": {
+            "left": 0,
+            "top": 108,
+            "right": 389.984375,
+            "bottom": 617,
+            "width": 389.984375,
+            "height": 509
+          }
+        },
+        "mode": "3d"
+      },
+      {
+        "width": 740,
+        "height": 360,
+        "scrollWidth": 740,
+        "elements": {
+          "tap": {
+            "left": 584.3125,
+            "top": 267,
+            "right": 728,
+            "bottom": 339,
+            "width": 143.6875,
+            "height": 72
+          },
+          "down": {
+            "left": 12,
+            "top": 284,
+            "right": 67,
+            "bottom": 339,
+            "width": 55,
+            "height": 55
+          },
+          "up": {
+            "left": 75,
+            "top": 284,
+            "right": 130,
+            "bottom": 339,
+            "width": 55,
+            "height": 55
+          },
+          "feedback": {
+            "left": 286.4765625,
+            "top": 307.75,
+            "right": 399.7109375,
+            "bottom": 324,
+            "width": 113.234375,
+            "height": 16.25
+          },
+          "scene": {
+            "left": 0,
+            "top": 48,
+            "right": 740,
+            "bottom": 360,
+            "width": 740,
+            "height": 312
+          }
+        },
+        "mode": "3d"
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "scrollWidth": 844,
+        "elements": {
+          "tap": {
+            "left": 688.3125,
+            "top": 297,
+            "right": 832,
+            "bottom": 369,
+            "width": 143.6875,
+            "height": 72
+          },
+          "down": {
+            "left": 12,
+            "top": 314,
+            "right": 67,
+            "bottom": 369,
+            "width": 55,
+            "height": 55
+          },
+          "up": {
+            "left": 75,
+            "top": 314,
+            "right": 130,
+            "bottom": 369,
+            "width": 55,
+            "height": 55
+          },
+          "feedback": {
+            "left": 338.4765625,
+            "top": 337.75,
+            "right": 451.7109375,
+            "bottom": 354,
+            "width": 113.234375,
+            "height": 16.25
+          },
+          "scene": {
+            "left": 0,
+            "top": 48,
+            "right": 844,
+            "bottom": 390,
+            "width": 844,
+            "height": 342
+          }
+        },
+        "mode": "3d"
+      },
+      {
+        "width": 1366,
+        "height": 768,
+        "scrollWidth": 1366,
+        "elements": {
+          "tap": {
+            "left": 1115.78125,
+            "top": 657,
+            "right": 1348,
+            "bottom": 729,
+            "width": 232.21875,
+            "height": 72
+          },
+          "down": {
+            "left": 18,
+            "top": 641.578125,
+            "right": 99.953125,
+            "bottom": 729,
+            "width": 81.953125,
+            "height": 87.421875
+          },
+          "up": {
+            "left": 108.953125,
+            "top": 641.578125,
+            "right": 190.90625,
+            "bottom": 729,
+            "width": 81.953125,
+            "height": 87.421875
+          },
+          "feedback": {
+            "left": 559.9453125,
+            "top": 669.234375,
+            "right": 730.1796875,
+            "bottom": 694,
+            "width": 170.234375,
+            "height": 24.765625
+          },
+          "scene": {
+            "left": 0,
+            "top": 66,
+            "right": 1366,
+            "bottom": 768,
+            "width": 1366,
+            "height": 702
+          }
+        },
+        "mode": "3d"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "scrollWidth": 1920,
+        "elements": {
+          "tap": {
+            "left": 1657,
+            "top": 969,
+            "right": 1902,
+            "bottom": 1041,
+            "width": 245,
+            "height": 72
+          },
+          "down": {
+            "left": 18,
+            "top": 952,
+            "right": 106,
+            "bottom": 1041,
+            "width": 88,
+            "height": 89
+          },
+          "up": {
+            "left": 115,
+            "top": 952,
+            "right": 203,
+            "bottom": 1041,
+            "width": 88,
+            "height": 89
+          },
+          "feedback": {
+            "left": 836.609375,
+            "top": 981,
+            "right": 1007.109375,
+            "bottom": 1006,
+            "width": 170.5,
+            "height": 25
+          },
+          "scene": {
+            "left": 0,
+            "top": 66,
+            "right": 1920,
+            "bottom": 1080,
+            "width": 1920,
+            "height": 1014
+          }
+        },
+        "mode": "3d"
+      }
+    ],
+    "narrowSettings": {
+      "x": 12,
+      "y": 55,
+      "width": 336,
+      "height": 492.140625
+    },
+    "closingMenuKeepsPause": true,
+    "garageClose": {
+      "from": {
+        "callbacks": 506,
+        "draws": 8485
+      },
+      "to": {
+        "callbacks": 506,
+        "draws": 8485
+      }
+    },
+    "lazyGarage": true,
+    "heapBytesAtPause": {
+      "usedSize": 15730764,
+      "totalSize": 21348352,
+      "embedderHeapUsedSize": 2380192,
+      "backingStorageSize": 36353986
+    }
+  }
+}

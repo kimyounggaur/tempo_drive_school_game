@@ -1,0 +1,51 @@
+{
+  "checks": {
+    "first thumb reserves shift": {
+      "pass": true,
+      "observation": null
+    },
+    "overlapping thumbs, duplicate tap and keyboard repeat": {
+      "pass": true,
+      "observation": {
+        "result": "on",
+        "entries": 1,
+        "queue": 8,
+        "trustedTouches": 4
+      }
+    },
+    "repeated pause restarts four unscored beats with pending shift": {
+      "pass": true,
+      "observation": {
+        "recovery": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "scored": 2,
+        "queue": 2
+      }
+    },
+    "original 67 exercises and 25 self-tests": {
+      "pass": true,
+      "observation": {
+        "pass": 25,
+        "total": 25,
+        "fails": []
+      }
+    },
+    "no external resource requests": {
+      "pass": true,
+      "observation": []
+    },
+    "no JavaScript errors": {
+      "pass": true,
+      "observation": []
+    }
+  },
+  "errors": [],
+  "external_requests": [],
+  "results": {},
+  "artifact_sha256": "ebfa3df07b7dfab8c1eac94adf495095a3abeff8b0a0d9b708f567a6a6281cef",
+  "engine": "Chromium 158.0.8127.0"
+}

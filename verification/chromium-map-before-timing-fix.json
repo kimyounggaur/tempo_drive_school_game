@@ -1,0 +1,380 @@
+{
+  "checks": {
+    "SVG-only offline mode": {
+      "pass": true,
+      "observation": null
+    },
+    "map: bar shifts and duration": {
+      "pass": true,
+      "observation": [
+        [
+          2,
+          8
+        ],
+        [
+          3,
+          14
+        ],
+        [
+          2,
+          18
+        ]
+      ]
+    },
+    "map: 16 judged beats": {
+      "pass": true,
+      "observation": null
+    },
+    "map: 16 on-time, boost once": {
+      "pass": true,
+      "observation": {
+        "on": 16,
+        "early": 0,
+        "late": 0,
+        "miss": 0,
+        "total": 16,
+        "boosts": 1,
+        "help": 0,
+        "recovery": [
+          {
+            "gear": 2,
+            "evaluated": 4,
+            "firstOn": 1
+          },
+          {
+            "gear": 3,
+            "evaluated": 4,
+            "firstOn": 1
+          },
+          {
+            "gear": 2,
+            "evaluated": 4,
+            "firstOn": 1
+          }
+        ]
+      }
+    },
+    "map: finish progress": {
+      "pass": true,
+      "observation": 1
+    },
+    "map: position is monotonic": {
+      "pass": true,
+      "observation": 367
+    },
+    "map: deceleration speed ratio": {
+      "pass": true,
+      "observation": 0.666029514594317
+    },
+    "map: trusted touch and keyboard": {
+      "pass": true,
+      "observation": {
+        "touch": 16,
+        "keyboard": 16
+      }
+    },
+    "map: sampled audio output": {
+      "pass": true,
+      "observation": 0.14712689816951752
+    },
+    "map: 32 scheduled beat clicks and BPM transitions": {
+      "pass": false,
+      "observation": {
+        "count": 31,
+        "frequencies": [
+          95,
+          105,
+          160,
+          440,
+          730,
+          1050
+        ]
+      }
+    },
+    "original 67 exercises and 25 self-tests": {
+      "pass": true,
+      "observation": {
+        "pass": 25,
+        "total": 25,
+        "fails": []
+      }
+    },
+    "no external resource requests": {
+      "pass": true,
+      "observation": []
+    },
+    "no JavaScript errors": {
+      "pass": true,
+      "observation": []
+    }
+  },
+  "errors": [],
+  "external_requests": [],
+  "results": {
+    "map": "한 바퀴 완주\n\n감속 후 첫 정박 · 첫 평가 박\n\n감속 구간 다시 연습한 바퀴 다시\n\n정박 16 / 16박 · 빠름 0 · 늦음 0 · 놓침 0\n\n변속 후 첫 정박\n변속\t새 빠르기\t첫 정박\n1 → 2단\t안단테 · 80 BPM\t첫 평가 박\n2 → 3단\t알레그로 · 120 BPM\t첫 평가 박\n3 → 2단\t안단테 · 80 BPM\t첫 평가 박\n\n리듬 부스트 1회 · 도움받은 변속 0회"
+  },
+  "artifact_sha256": "a6f181eb3acd462b7892fb29f4dcaf9e52f309644a46d3c20322dae69f04cc8c",
+  "engine": "Chromium 158.0.8127.0",
+  "renderer_stats": null,
+  "graphics_setting": "auto",
+  "input_log": [
+    [
+      0,
+      "keydown",
+      137.6,
+      0.6,
+      "첫 4박은 적응"
+    ],
+    [
+      1,
+      "pointerdown",
+      2.0,
+      298.1,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      2,
+      "keydown",
+      1.0,
+      0.2,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      3,
+      "pointerdown",
+      3.6,
+      10.1,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      4,
+      "keydown",
+      0.9,
+      0.3,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      5,
+      "pointerdown",
+      12.8,
+      19.7,
+      "변속 예약"
+    ],
+    [
+      6,
+      "keydown",
+      1.5,
+      0.4,
+      "정박!"
+    ],
+    [
+      7,
+      "pointerdown",
+      3.2,
+      23.6,
+      "정박!"
+    ],
+    [
+      8,
+      "keydown",
+      1.2,
+      0.3,
+      "정박!"
+    ],
+    [
+      9,
+      "pointerdown",
+      3.1,
+      10.9,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      10,
+      "keydown",
+      1.1,
+      1.9,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      11,
+      "pointerdown",
+      -0.3,
+      12.1,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      12,
+      "keydown",
+      1.6,
+      2.5,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      13,
+      "pointerdown",
+      0.8,
+      11.8,
+      "변속 예약"
+    ],
+    [
+      14,
+      "keydown",
+      0.9,
+      0.2,
+      "정박!"
+    ],
+    [
+      15,
+      "pointerdown",
+      10.0,
+      19.6,
+      "정박!"
+    ],
+    [
+      16,
+      "keydown",
+      0.9,
+      0.3,
+      "정박!"
+    ],
+    [
+      17,
+      "pointerdown",
+      1.2,
+      12.8,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      18,
+      "keydown",
+      -0.3,
+      0.3,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      19,
+      "pointerdown",
+      1.1,
+      12.5,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      20,
+      "keydown",
+      1.2,
+      0.2,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      21,
+      "pointerdown",
+      1.2,
+      11.3,
+      "변속 예약"
+    ],
+    [
+      22,
+      "keydown",
+      4.2,
+      0.4,
+      "정박!"
+    ],
+    [
+      23,
+      "pointerdown",
+      1.6,
+      11.8,
+      "정박!"
+    ],
+    [
+      24,
+      "keydown",
+      1.5,
+      0.3,
+      "정박!"
+    ],
+    [
+      25,
+      "pointerdown",
+      1.5,
+      12.2,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      26,
+      "keydown",
+      6.8,
+      0.5,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      27,
+      "pointerdown",
+      2.0,
+      11,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      28,
+      "keydown",
+      1.9,
+      0.2,
+      "적응 박 · 점수 제외"
+    ],
+    [
+      29,
+      "pointerdown",
+      -1.4,
+      13.6,
+      "정박!"
+    ],
+    [
+      30,
+      "keydown",
+      0.8,
+      0.2,
+      "정박!"
+    ],
+    [
+      31,
+      "pointerdown",
+      1.4,
+      15.5,
+      "정박!"
+    ]
+  ],
+  "tapped_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ]
+}

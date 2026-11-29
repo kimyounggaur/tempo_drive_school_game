@@ -1,0 +1,225 @@
+{
+  "baseline": "v0.2",
+  "clicks": [
+    {
+      "t": 0,
+      "gear": 1,
+      "phase": 0,
+      "adapt": true
+    },
+    {
+      "t": 1,
+      "gear": 1,
+      "phase": 0,
+      "adapt": true
+    },
+    {
+      "t": 2,
+      "gear": 1,
+      "phase": 0,
+      "adapt": true
+    },
+    {
+      "t": 3,
+      "gear": 1,
+      "phase": 0,
+      "adapt": true
+    },
+    {
+      "t": 4,
+      "gear": 1,
+      "phase": 0,
+      "adapt": false
+    },
+    {
+      "t": 5,
+      "gear": 1,
+      "phase": 0,
+      "adapt": false
+    },
+    {
+      "t": 6,
+      "gear": 1,
+      "phase": 0,
+      "adapt": false
+    },
+    {
+      "t": 7,
+      "gear": 1,
+      "phase": 0,
+      "adapt": false
+    },
+    {
+      "t": 8,
+      "gear": 2,
+      "phase": 1,
+      "adapt": true
+    },
+    {
+      "t": 8.75,
+      "gear": 2,
+      "phase": 1,
+      "adapt": true
+    },
+    {
+      "t": 9.5,
+      "gear": 2,
+      "phase": 1,
+      "adapt": true
+    },
+    {
+      "t": 10.25,
+      "gear": 2,
+      "phase": 1,
+      "adapt": true
+    },
+    {
+      "t": 11,
+      "gear": 2,
+      "phase": 1,
+      "adapt": false
+    },
+    {
+      "t": 11.75,
+      "gear": 2,
+      "phase": 1,
+      "adapt": false
+    },
+    {
+      "t": 12.5,
+      "gear": 2,
+      "phase": 1,
+      "adapt": false
+    },
+    {
+      "t": 13.25,
+      "gear": 2,
+      "phase": 1,
+      "adapt": false
+    },
+    {
+      "t": 14,
+      "gear": 3,
+      "phase": 2,
+      "adapt": true
+    },
+    {
+      "t": 14.5,
+      "gear": 3,
+      "phase": 2,
+      "adapt": true
+    },
+    {
+      "t": 15,
+      "gear": 3,
+      "phase": 2,
+      "adapt": true
+    },
+    {
+      "t": 15.5,
+      "gear": 3,
+      "phase": 2,
+      "adapt": true
+    },
+    {
+      "t": 16,
+      "gear": 3,
+      "phase": 2,
+      "adapt": false
+    },
+    {
+      "t": 16.5,
+      "gear": 3,
+      "phase": 2,
+      "adapt": false
+    },
+    {
+      "t": 17,
+      "gear": 3,
+      "phase": 2,
+      "adapt": false
+    },
+    {
+      "t": 17.5,
+      "gear": 3,
+      "phase": 2,
+      "adapt": false
+    },
+    {
+      "t": 18,
+      "gear": 2,
+      "phase": 3,
+      "adapt": true
+    },
+    {
+      "t": 18.75,
+      "gear": 2,
+      "phase": 3,
+      "adapt": true
+    },
+    {
+      "t": 19.5,
+      "gear": 2,
+      "phase": 3,
+      "adapt": true
+    },
+    {
+      "t": 20.25,
+      "gear": 2,
+      "phase": 3,
+      "adapt": true
+    },
+    {
+      "t": 21,
+      "gear": 2,
+      "phase": 3,
+      "adapt": false
+    },
+    {
+      "t": 21.75,
+      "gear": 2,
+      "phase": 3,
+      "adapt": false
+    },
+    {
+      "t": 22.5,
+      "gear": 2,
+      "phase": 3,
+      "adapt": false
+    },
+    {
+      "t": 23.25,
+      "gear": 2,
+      "phase": 3,
+      "adapt": false
+    }
+  ],
+  "end": 24,
+  "summary": {
+    "on": 16,
+    "early": 0,
+    "late": 0,
+    "miss": 0,
+    "total": 16,
+    "boosts": 1,
+    "help": 0,
+    "recovery": [
+      {
+        "gear": 2,
+        "evaluated": 4,
+        "firstOn": 1
+      },
+      {
+        "gear": 3,
+        "evaluated": 4,
+        "firstOn": 1
+      },
+      {
+        "gear": 2,
+        "evaluated": 4,
+        "firstOn": 1
+      }
+    ]
+  },
+  "legacySha256": "e092cc06400de3ea4e0fa4d2503abbf830d68ae6134f3b819292c0047b6e57e5"
+}

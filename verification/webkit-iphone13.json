@@ -1,0 +1,66 @@
+{
+  "files": {
+    "index.html": "2d4d471eb7ebc18bd2c6d6c1a07ab16193998315c6ff239b2d26fb03a6014a7d",
+    "game.js": "8714a51d41502ec5dde7de1d6bbff65590c9fe697de23d2129d707a6f5a55213"
+  },
+  "webkit": {
+    "version": "26.5",
+    "profile": "iPhone 13 Linux WebKit emulation",
+    "initial": {
+      "width": 390,
+      "height": 664,
+      "scrollWidth": 390,
+      "elements": {
+        "tap": {
+          "left": 121.328125,
+          "top": 514,
+          "right": 268.65625,
+          "bottom": 586,
+          "width": 147.328125,
+          "height": 72
+        },
+        "down": {
+          "left": 12,
+          "top": 514,
+          "right": 113.328125,
+          "bottom": 586,
+          "width": 101.328125,
+          "height": 72
+        },
+        "up": {
+          "left": 276.65625,
+          "top": 514,
+          "right": 378,
+          "bottom": 586,
+          "width": 101.34375,
+          "height": 72
+        },
+        "feedback": {
+          "left": 12,
+          "top": 486.625,
+          "right": 39.609375,
+          "bottom": 505.375,
+          "width": 27.609375,
+          "height": 18.75
+        },
+        "scene": {
+          "left": 0,
+          "top": 108,
+          "right": 390,
+          "bottom": 367.921875,
+          "width": 390,
+          "height": 259.921875
+        }
+      },
+      "mode": "3d"
+    },
+    "progressAfterTouch": 0.03426374716553288,
+    "resumed": true,
+    "fullLapShifts": [
+      2,
+      3,
+      2
+    ],
+    "scriptErrors": []
+  }
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a151b">
+  <title>템포 운전학교 · Night GP</title>
+  <!-- STYLES -->
+</head>
+<body>
+  <header class="pitbar">
+    <div class="brand">
+      <span class="track-sign" aria-hidden="true"></span>
+      <h1>템포 운전학교</h1><span class="edition" lang="en">Night GP</span>
+    </div>
+    <nav class="toolbar" aria-label="주행 메뉴">
+      <span class="signature">레슨 디자이너</span>
+      <button id="pause" class="header-button" type="button" disabled aria-label="일시정지"><span class="pause-mark" aria-hidden="true"></span><span class="optional-label">일시정지</span></button>
+      <details id="legacy" class="menu legacy-menu">
+        <summary class="header-button" aria-label="기존 2D 연습"><span class="legacy-mark" aria-hidden="true">2D</span><span class="optional-label">기존 연습</span></summary>
+        <section class="flyout legacy-flyout" aria-labelledby="legacyTitle">
+          <div class="sheet-head"><div><p class="eyeline">기존 수업</p><h2 id="legacyTitle">2D 빠르기 연습</h2></div><button type="button" class="quiet" id="closeLegacy">닫기</button></div>
+          <iframe id="old" sandbox="allow-scripts" title="기존 2D 빠르기 연습 67개 과제"></iframe>
+        </section>
+      </details>
+      <details id="settings" class="menu settings-menu">
+        <summary class="header-button" aria-label="설정"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M3 7h7m4 0h7M3 17h12m4 0h2"/><circle cx="12" cy="7" r="2"/><circle cx="17" cy="17" r="2"/></svg><span class="optional-label">설정</span></summary>
+        <section class="flyout settings-flyout" aria-labelledby="settingsTitle">
+          <div class="sheet-head"><h2 id="settingsTitle">주행 설정</h2><button class="quiet" id="closeSettings" type="button">닫기</button></div>
+          <div class="setting-row"><span>주행 화면</span><button class="quiet" id="viewMode" type="button">2D로 주행</button></div>
+          <label class="setting-row" for="quality"><span>3D 그래픽</span><select id="quality"><option value="auto">자동</option><option value="standard">표준</option><option value="high">고화질</option></select></label>
+          <label class="setting-row" for="mute"><span>메트로놈 음소거</span><input type="checkbox" id="mute"></label>
+          <label class="setting-row" for="effects"><span>주행 효과음 음소거</span><input type="checkbox" id="effects"></label>
+          <label class="setting-row" for="calm"><span>모션 줄이기</span><input type="checkbox" id="calm"></label>
+          <button class="quiet wide-action" type="button" id="garage">GT 07 차고 열기</button>
+          <button class="quiet wide-action" id="retry" type="button" disabled>한 바퀴 다시 시작</button>
+          <p class="keyguide"><kbd>Space</kbd> 박 누르기 <span>·</span> <kbd>↑</kbd><kbd>↓</kbd> 기어</p>
+        </section>
+      </details>
+    </nav>
+  </header>
+
+  <main class="race" id="view" aria-label="Night GP 서킷">
+    <div class="road-view">
+      <canvas id="scene" aria-label="3D 서킷과 자동차"></canvas>
+      <svg id="map" viewBox="0 0 320 160" preserveAspectRatio="xMidYMid meet" role="img" aria-label="2D 서킷과 현재 차량 위치" hidden>
+        <defs>
+          <pattern id="mapGrid" x="0" y="0" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M 15 0 L 0 0 0 15" stroke="#598284" stroke-width=".4" fill="none" opacity=".42"/></pattern>
+          <path id="mapPath" d="M44,79 C44,52 66,46 90,46 L233,46 C292,46 292,114 233,114 L90,114 C66,114 44,106 44,79Z"/>
+        </defs>
+        <rect x="-160" y="-80" width="640" height="320" fill="url(#mapGrid)"/>
+        <use href="#mapPath" class="map-edge"/><use href="#mapPath" class="map-fill"/>
+        <use href="#mapPath" class="map-line"/>
+        <circle id="mapCar" cx="44" cy="79" r="4.8" fill="#ffbf71" stroke="#fff2c8" stroke-width="1.5"/>
+      </svg>
+    </div>
+    <div class="shade" id="darken" aria-hidden="true"></div>
+    <section id="box" class="brief" aria-labelledby="boxTitle">
+      <div class="brief-top"><span class="course-flag" aria-hidden="true"></span><span>야간 서킷 · 한 바퀴</span></div>
+      <h2 id="boxTitle">첫 바퀴</h2>
+      <p id="boxText">기어를 바꾸고, 새 빠르기에 맞춰 박을 눌러요.</p>
+      <div class="course-tempos" aria-label="코스 빠르기 순서"><b>60</b><i>→</i><b>80</b><i>→</i><b>120</b><i>→</i><b>80</b><span>BPM</span></div>
+      <div class="launch-actions">
+        <button id="start" type="button" class="primary">주행 시작 <span aria-hidden="true">→</span></button>
+        <button id="resume" type="button" class="primary" hidden>주행 재개 <span aria-hidden="true">→</span></button>
+        <button id="start2d" type="button" class="quiet">2D로 시작</button>
+      </div>
+      <p id="status" class="load-status">서킷 준비 중</p>
+    </section>
+
+    <div class="current hud-plate" aria-label="현재 기어와 빠르기">
+      <strong id="gear" class="gear-tag">1단</strong>
+      <div class="gear-readout"><strong id="gearName">아다지오</strong><span class="tempo-line"><b id="bpm">60</b><small>BPM</small></span></div>
+    </div>
+    <div id="next" class="next hud-plate" aria-label="변속 예약" hidden></div>
+    <div class="beat-hud hud-plate">
+      <span class="beat-label" id="phase">준비</span>
+      <div id="beats" role="group" aria-label="한 마디의 네 박"><span>1</span><span>2</span><span>3</span><span>4</span></div>
+    </div>
+    <div class="response">
+      <strong id="feedback">첫 4박은 적응</strong><span id="boost"></span>
+      <span class="score" id="score"></span>
+    </div>
+    <div class="controls" role="group" aria-label="기어와 박 입력">
+      <button class="gear-button" id="down" type="button" aria-label="기어 내리기" disabled><b aria-hidden="true">−</b><span>기어</span></button>
+      <button id="tap" class="tap" type="button" disabled><svg aria-hidden="true" width="32" height="27" viewBox="0 0 34 26" fill="none"><path d="M1 14h7l3-5 4 12 4-18 4 14 3-5h7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>박 누르기</span></button>
+      <button class="gear-button" id="up" type="button" aria-label="기어 올리기" disabled><b aria-hidden="true">+</b><span>기어</span></button>
+    </div>
+    <div class="instruction"><span id="hint">주행 시작을 눌러 주세요.</span><button id="help" class="helper" type="button" disabled>이번 변속 도움받기</button></div>
+    <div class="lap-line"><span id="roadMode">3D 주행</span><progress id="progress" value="0" max="1" aria-label="코스 진행률"></progress></div>
+    <section id="result" class="result" aria-label="주행 결과" tabindex="-1" hidden></section>
+  </main>
+  <dialog id="garageView" aria-labelledby="garageTitle">
+    <div class="sheet-head"><h2 id="garageTitle">GT 07 차고</h2><button class="quiet" id="closeGarage" type="button">닫기</button></div>
+    <canvas id="garageCanvas" aria-label="Tempo GT 07 차량 모델"></canvas>
+    <p id="garageStatus" role="status"></p>
+  </dialog>
+  <div class="sr-only" id="announce" role="status" aria-live="polite" aria-atomic="true"></div>
+  <!-- SCRIPTS -->
+</body>
+</html>
